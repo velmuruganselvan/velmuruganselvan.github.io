@@ -61,10 +61,10 @@ export default function Hero({ onOpenResume }) {
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
-            Enterprise Distributed Systems Architect &{' '}
+          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.15]">
+            Senior Software Engineer &{' '}
             <span className="bg-gradient-to-r from-sky-400 via-brand-400 to-indigo-300 bg-clip-text text-transparent">
-              Backend Lead
+              Distributed Systems Architect
             </span>
           </h1>
 
@@ -73,31 +73,8 @@ export default function Hero({ onOpenResume }) {
             16+ years architecting mission-critical, high-throughput microservices, event-driven streaming architectures (<strong className="text-white font-semibold">Kafka / AWS MSK</strong>), and automated enterprise API governance (<strong className="text-white font-semibold">OPA / Spectral</strong>) across <strong className="text-white font-semibold">JPMorgan Chase</strong>, <strong className="text-white font-semibold">Capital One</strong>, <strong className="text-white font-semibold">The Home Depot</strong>, and <strong className="text-white font-semibold">Ford Motors</strong>.
           </p>
 
-          {/* Geographic Mobility Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto pt-2 text-left text-xs">
-            <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-500/40 transition">
-              <div className="flex items-center gap-2 font-bold text-slate-100 mb-1">
-                <Globe className="w-4 h-4 text-brand-400 shrink-0" />
-                <span>USA Track (Nationwide)</span>
-              </div>
-              <p className="text-slate-400 text-[11px] leading-relaxed">
-                Remote-first preferred. Open nationwide for Senior / Staff / Lead / EM roles with <strong className="text-slate-200">H-1B transfer sponsorship</strong>.
-              </p>
-            </div>
-
-            <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-500/40 transition">
-              <div className="flex items-center gap-2 font-bold text-slate-100 mb-1">
-                <Globe className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Europe & UK Relocation Track</span>
-              </div>
-              <p className="text-slate-400 text-[11px] leading-relaxed">
-                Open to relocation across Germany, Ireland, Netherlands, UK, Sweden, Switzerland with <strong className="text-slate-200">visa sponsorship</strong>.
-              </p>
-            </div>
-          </div>
-
           {/* Action CTAs */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a
               href="#architecture"
               className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-brand-600 via-brand-500 to-sky-500 hover:from-brand-500 hover:to-sky-400 text-white font-bold text-sm shadow-xl shadow-brand-500/25 flex items-center justify-center gap-2 transition active:scale-95"

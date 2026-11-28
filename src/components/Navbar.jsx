@@ -56,7 +56,7 @@ export default function Navbar({ onOpenResume }) {
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-450 animate-pulse"></span>
               </div>
               <div className="text-[11px] font-mono text-slate-400">
-                Staff / Senior Systems Architect
+                Senior Software Engineer
               </div>
             </div>
           </a>

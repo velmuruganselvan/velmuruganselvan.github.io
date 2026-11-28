@@ -100,13 +100,37 @@ export default function ContactSection() {
                 <MapPin className="w-4 h-4" />
               </div>
               <div>
-                <span className="text-[10px] font-mono text-slate-500 uppercase block font-semibold">Location & Mobility</span>
+                <span className="text-[10px] font-mono text-slate-500 uppercase block font-semibold">Location Base</span>
                 <span className="text-xs sm:text-sm font-bold text-white block">
                   {personalInfo.location}
                 </span>
-                <span className="text-[11px] text-slate-400">
-                  Open to USA Nationwide (Remote) & Europe Relocation
-                </span>
+              </div>
+            </div>
+
+            {/* Work Authorization & Mobility Block */}
+            <div className="p-4 rounded-2xl bg-navy-900/80 border border-white/10 space-y-2.5">
+              <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider block font-bold">
+                Work Authorization & Mobility
+              </span>
+              
+              <div className="p-3 rounded-xl bg-white/5 border border-white/5 text-xs">
+                <div className="flex items-center gap-1.5 font-bold text-slate-200">
+                  <Globe className="w-3.5 h-3.5 text-brand-400" />
+                  <span>USA Roles (Nationwide)</span>
+                </div>
+                <p className="text-slate-400 text-[11px] mt-0.5 leading-relaxed">
+                  Remote-first preferred. Open nationwide with standard <strong className="text-slate-200">H-1B transfer sponsorship</strong>.
+                </p>
+              </div>
+
+              <div className="p-3 rounded-xl bg-white/5 border border-white/5 text-xs">
+                <div className="flex items-center gap-1.5 font-bold text-slate-200">
+                  <Globe className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>Europe & UK Relocation</span>
+                </div>
+                <p className="text-slate-400 text-[11px] mt-0.5 leading-relaxed">
+                  Open to international relocation with <strong className="text-slate-200">visa sponsorship</strong> across Germany, Ireland, Netherlands, UK, Switzerland, and Sweden.
+                </p>
               </div>
             </div>
 

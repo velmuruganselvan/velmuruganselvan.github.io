@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Velmurugan Selvan",
-  title: "Senior Software Engineer & Distributed Systems Architect",
+  title: "Senior Software Engineer",
   tagline: "16+ Years Engineering Scalable Microservices, Cloud Infrastructure & Enterprise API Governance",
   summary: "Senior Software Engineer with over 16 years of experience specializing in highly scalable backend systems, cloud infrastructure, and enterprise API governance. Proven track record designing and deploying distributed Microservices using Java 21, Spring Boot, and Event Driven Architecture. Expertise in platform observability, container orchestration, and integrating modern AI developer tools into enterprise engineering workflows to accelerate delivery.",
   location: "Wilmington, DE, USA",
