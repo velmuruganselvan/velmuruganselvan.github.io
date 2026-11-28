@@ -24,7 +24,7 @@ SKILLS
 - Databases & Big Data: PostgreSQL, MongoDB, MySQL, Cassandra, Redis, Apache Spark, Apache NiFi, Kylo
 - Testing & Quality: Component Testing, Contract Testing, End-to-End (E2E), Acceptance Testing, JUnit 5, Mockito, Testcontainers
 - Security & Governance: OPA (Rego), Spectral-to-OPA Policy Migration, API Compliance, OAuth2/OIDC
-- Observability: Splunk (Certified Admin & Power User), Dynatrace, Prometheus
+- Observability: Splunk (Certified Admin & Power User), Dynatrace APM, Grafana Dashboards, Prometheus
 - Leadership & AI: Mentoring Junior Engineers, Cross-Functional Alignment (Product, Principal Engineers, EMs), Claude Code custom skills
 
 EXPERIENCE

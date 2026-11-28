@@ -56,13 +56,13 @@ export default function ArchitectureCaseStudies() {
       </div>
 
       {/* Case Studies Grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
         {filteredStudies.map((study) => (
           <div
             key={study.id}
-            className="group relative bg-navy-900/60 rounded-3xl border border-white/10 hover:border-brand-500/40 p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 shadow-xl shadow-black/30 hover:-translate-y-1"
+            className="group relative bg-navy-900/60 rounded-3xl border border-white/10 hover:border-brand-500/40 p-6 sm:p-8 flex flex-col h-full transition-all duration-300 shadow-xl shadow-black/30 hover:-translate-y-1"
           >
-            <div>
+            <div className="flex-1 flex flex-col">
               {/* Header: Company & Category Pill */}
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-4 border-b border-white/5">
                 <div>
@@ -107,7 +107,7 @@ export default function ArchitectureCaseStudies() {
               </div>
 
               {/* Key Impact & Results */}
-              <div className="mb-6">
+              <div className="mb-6 flex-1">
                 <span className="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-bold block mb-2.5">
                   Production Impact & Metrics:
                 </span>
@@ -123,7 +123,7 @@ export default function ArchitectureCaseStudies() {
             </div>
 
             {/* Tech Stack Tags Footer */}
-            <div className="pt-4 border-t border-white/5">
+            <div className="mt-auto pt-4 border-t border-white/5">
               <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500 block mb-2">
                 Technologies & Architecture:
               </span>

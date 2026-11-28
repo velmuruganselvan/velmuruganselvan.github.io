@@ -56,19 +56,19 @@ export const caseStudies = [
     title: "Enterprise API Governance: Spectral-to-OPA Migration, ADR/PRD & Platform Skills",
     category: "Distributed Systems & Governance",
     featured: true,
-    overview: "Spearheaded the major enterprise migration from Spectral linting to Open Policy Agent (OPA), converting 100% of existing compliance policies into declarative OPA/Rego rules, while authoring Architectural Decision Records (ADRs), partnering on PRDs with Product and Principal Engineers, implementing Blue-Green zero-downtime deployments, and creating custom developer skills widely adopted across JPMC engineering squads.",
-    challenge: "Legacy Spectral linting rules suffered from fragmentation and performance bottlenecks, while scaling multi-squad microservices required rigorous architectural alignment (ADRs/PRDs), zero-downtime Blue-Green deployments, and robust contract/E2E testing suites.",
-    solution: "Engineered automated policy enforcement pipelines by converting 100% of existing policies into unified OPA Rego policies. Authored ADRs and collaborated on PRDs with Product Managers, Principal Engineers, and Engineering Managers to drive technical priorities. Architected low-latency microservices with Java 21 and Spring Boot inside Kubernetes, decoupled banking transactions using Apache Kafka and AWS MSK, executed automated Blue-Green zero-downtime deployments, established end-to-end, contract, and acceptance testing pipelines, authored widely used CCB developer skills, and mentored junior engineers.",
+    overview: "Spearheaded the major enterprise migration from Spectral linting to Open Policy Agent (OPA), converting 100% of existing compliance policies into declarative OPA/Rego rules, while authoring Architectural Decision Records (ADRs), partnering on PRDs with Product and Principal Engineers, implementing Blue-Green zero-downtime deployments, deploying full-stack observability (Dynatrace, Grafana, Prometheus, Splunk), and creating custom developer skills widely adopted across JPMC engineering squads.",
+    challenge: "Legacy Spectral linting rules suffered from fragmentation and performance bottlenecks, while scaling multi-squad microservices required rigorous architectural alignment (ADRs/PRDs), zero-downtime Blue-Green deployments, end-to-end telemetry, and robust contract/E2E testing suites.",
+    solution: "Engineered automated policy enforcement pipelines by converting 100% of existing policies into unified OPA Rego policies. Authored ADRs and collaborated on PRDs with Product Managers, Principal Engineers, and Engineering Managers to drive technical priorities. Architected low-latency microservices with Java 21 and Spring Boot inside Kubernetes, decoupled banking transactions using Apache Kafka and AWS MSK, executed automated Blue-Green zero-downtime deployments, established contract and E2E testing pipelines, and deployed enterprise observability across Dynatrace, Grafana, Prometheus, and Splunk for proactive SLI/SLO tracking.",
     impact: [
       "Successfully migrated 100% of legacy Spectral rules into standardized, high-performance OPA Rego policies",
-      "Authored Architectural Decision Records (ADRs) and collaborated on PRDs with Product and Principal Engineers to define enterprise roadmaps",
+      "Authored Architectural Decision Records (ADRs) and collaborated on PRDs with Product and Principal Engineers",
       "Executed automated Blue-Green zero-downtime deployment strategies across Kubernetes clusters",
       "Instituted comprehensive Contract, End-to-End (E2E), and Acceptance testing pipelines guaranteeing backwards compatibility",
+      "Engineered full-stack telemetry and real-time operational alerting using Dynatrace, Grafana, Prometheus, and Splunk",
       "Created custom CCB developer skills widely adopted and utilized across JPMorgan Chase teams",
-      "Decoupled monolithic banking workflows into resilient, event-driven microservices on AWS MSK",
-      "Mentored junior engineers on clean microservices design, OPA policies, and automated CI/CD quality gates"
+      "Decoupled monolithic banking workflows into resilient, event-driven microservices on AWS MSK with junior engineer mentorship"
     ],
-    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral-to-OPA Migration", "Blue-Green Deployments", "ADR / PRD Governance", "Contract & E2E Testing", "Apache Kafka", "AWS MSK", "Kubernetes", "Dynatrace", "Splunk"]
+    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral Migration", "Blue-Green Deployments", "ADR / PRD Governance", "Contract & E2E Testing", "Apache Kafka", "AWS MSK", "Dynatrace", "Grafana", "Prometheus", "Splunk"]
   },
   {
     id: "home-depot-coupon-engine",
@@ -78,16 +78,19 @@ export const caseStudies = [
     title: "High-Throughput Retail Coupon & Transactions Engine (Java 17)",
     category: "High-Volume Retail APIs",
     featured: true,
-    overview: "Architected high-availability backend API services and integration frameworks using Java 17, Spring Boot, PostgreSQL, and Cassandra processing high-volume retail coupon and promotion transactions for millions of retail customers with zero-downtime Blue-Green deployments.",
-    challenge: "Handling massive concurrent spikes during promotional campaigns and seasonal peaks without latency degradation or database contention.",
-    solution: "Built a distributed multi-tier architecture using Java 17, Spring Boot, PostgreSQL, and Apache Cassandra for ultra-fast key-value lookups. Implemented automated Blue-Green deployment strategies on Google Kubernetes Engine (GKE) via Jenkins and Spinnaker with rigorous contract, component, and acceptance testing.",
+    overview: "Architected high-availability backend API services and integration frameworks using Java 17, Spring Boot, PostgreSQL, and Apache Cassandra, processing high-volume retail coupon and promotion transactions for millions of retail customers with zero-downtime Blue-Green deployments across peak seasonal sales.",
+    challenge: "Handling massive concurrent traffic spikes during promotional campaigns, Black Friday events, and seasonal sales rushes without latency degradation, database contention, or cart checkout failures across e-commerce and in-store POS integrations.",
+    solution: "Engineered a resilient multi-tier microservices platform using Java 17 and Spring Boot on Google Kubernetes Engine (GKE). Decoupled coupon lookup and redemption pathways using Apache Cassandra for sub-millisecond distributed caching, backed by PostgreSQL for transactional integrity. Implemented automated Blue-Green deployment pipelines with Jenkins and Spinnaker to achieve zero-downtime production rollouts. Built comprehensive testing suites encompassing Contract, Component, and Acceptance testing to validate API contracts with upstream cart and POS systems, while embedding circuit breakers and resilient connection pooling.",
     impact: [
-      "Processed high-volume peak transactions with sub-50ms p99 latency on Java 17 and Spring Boot",
-      "Achieved zero-downtime Blue-Green deployments via automated GKE, Jenkins, and Spinnaker pipelines",
-      "Ensured rock-solid backward compatibility through automated component, contract, and acceptance testing suites",
-      "Eliminated transaction bottlenecks using Cassandra distributed caching and resilient connection pooling"
+      "Processed millions of peak coupon and promotional transactions with sub-50ms p99 response times on Java 17",
+      "Achieved 100% zero-downtime Blue-Green deployments on GKE via automated Jenkins and Spinnaker delivery pipelines",
+      "Constructed rigorous Contract, Component, and Acceptance testing suites guaranteeing backwards compatibility with cart & POS APIs",
+      "Eliminated transaction latency bottlenecks during seasonal promotional rushes utilizing Apache Cassandra distributed caching",
+      "Architected resilient circuit breaking (Resilience4j) and connection pooling preventing downstream database starvation",
+      "Maintained 99.99% service availability during peak Black Friday retail events with seamless operational scaling",
+      "Standardized multi-environment Docker and Kubernetes deployment templates accelerating sprint rollout velocity"
     ],
-    tech: ["Java 17", "Spring Boot", "Apache Cassandra", "PostgreSQL", "Docker", "GKE", "Jenkins", "Spinnaker", "Blue-Green Deployments", "Contract & Component Testing"]
+    tech: ["Java 17", "Spring Boot", "Apache Cassandra", "PostgreSQL", "Google Kubernetes Engine (GKE)", "Docker", "Jenkins", "Spinnaker", "Blue-Green Deployments", "Contract Testing", "Component Testing", "Acceptance Testing"]
   },
   {
     id: "capital-one-data-ingest",
@@ -216,15 +219,16 @@ export const skillCategories = [
     ]
   },
   {
-    category: "Observability, AI & Leadership",
+    category: "Observability, Telemetry & Leadership",
     icon: "Activity",
     skills: [
       { name: "Splunk (Certified Admin & Power User)", level: "Certified Expert", years: "8+ yrs" },
-      { name: "Dynatrace APM & Prometheus", level: "Advanced", years: "6+ yrs" },
-      { name: "Custom Developer Skills (JPMC)", level: "Expert", years: "4+ yrs" },
+      { name: "Dynatrace APM (Full-Stack Tracing)", level: "Expert", years: "6+ yrs" },
+      { name: "Grafana (Dashboards & Visualization)", level: "Expert", years: "6+ yrs" },
+      { name: "Prometheus (Metrics & Alerting)", level: "Expert", years: "6+ yrs" },
+      { name: "Custom CCB Developer Skills (JPMC)", level: "Expert", years: "4+ yrs" },
       { name: "Enterprise Chatbots (Ford Motors)", level: "Advanced", years: "5+ yrs" },
-      { name: "Mentoring Junior Engineers", level: "Expert", years: "8+ yrs" },
-      { name: "Cross-Functional Alignment (Product/Principal/EM)", level: "Expert", years: "8+ yrs" }
+      { name: "Mentoring Junior Engineers", level: "Expert", years: "8+ yrs" }
     ]
   }
 ];
@@ -242,12 +246,12 @@ export const experience = [
       "Architected robust backend solutions using Java Spring and Spring Boot within a Kubernetes environment, scaling infrastructure for high-throughput, low-latency financial transactions.",
       "Authored Architectural Decision Records (ADRs) and collaborated on Product Requirement Documents (PRDs) alongside Product Managers and Principal Engineers to steer strategic system designs.",
       "Implemented automated Blue-Green deployment strategies and established multi-tier Contract, End-to-End (E2E), and Acceptance testing suites to ensure continuous, zero-downtime releases.",
+      "Established comprehensive enterprise observability across distributed banking microservices by implementing Dynatrace APM, Prometheus metrics collection, custom Grafana operational dashboards, and Splunk, accelerating incident resolution and tracking SLIs/SLOs.",
       "Drove Event-Driven Architecture initiatives utilizing Apache Kafka and AWS MSK to decouple monolithic processes into scalable microservices.",
       "Mentored junior engineers on microservices architecture, OPA policy authoring, contract testing, and CI/CD best practices.",
-      "Collaborated closely with Product Managers, Principal Engineers, and Engineering Managers to prioritize technical roadmaps and architectural standards.",
-      "Established comprehensive system monitoring and alerting by integrating Dynatrace, Prometheus, and Splunk, enabling proactive issue resolution."
+      "Collaborated closely with Product Managers, Principal Engineers, and Engineering Managers to prioritize technical roadmaps and architectural standards."
     ],
-    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral Migration", "Blue-Green Deployments", "ADR / PRD", "Contract & E2E Testing", "Kafka", "AWS MSK", "Kubernetes", "Splunk", "Dynatrace", "Mentorship"]
+    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral Migration", "Blue-Green Deployments", "ADR / PRD", "Contract & E2E Testing", "Kafka", "AWS MSK", "Kubernetes", "Dynatrace", "Grafana", "Prometheus", "Splunk"]
   },
   {
     role: "Consultant / Backend Architect",
@@ -256,9 +260,10 @@ export const experience = [
     period: "Aug 2021 – Oct 2022",
     type: "Contract",
     highlights: [
-      "Architected high-availability backend API services using Java 17, Spring Boot, PostgreSQL, and Cassandra to process high-volume retail coupon transactions.",
+      "Architected high-availability backend API services using Java 17, Spring Boot, PostgreSQL, and Cassandra to process high-volume retail coupon and promotion transactions.",
       "Spearheaded cloud deployment pipelines on Google Kubernetes Engine (GKE) utilizing Jenkins and Spinnaker with automated Blue-Green deployment strategies achieving zero downtime.",
-      "Implemented rigorous contract testing, component testing, and acceptance testing suites to guarantee backward compatibility and continuous delivery."
+      "Implemented comprehensive Contract, Component, and Acceptance testing suites to guarantee backward compatibility and continuous delivery across retail checkout and cart APIs.",
+      "Engineered resilient connection pooling and circuit breakers preventing database starvation during peak seasonal retail sales."
     ],
     tech: ["Java 17", "Spring Boot", "Cassandra", "PostgreSQL", "Docker", "GKE", "Spinnaker", "Jenkins", "Blue-Green Deployments", "Contract & Component Testing"]
   },
