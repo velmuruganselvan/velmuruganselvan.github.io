@@ -16,13 +16,16 @@ PROFESSIONAL SUMMARY
 ${personalInfo.summary}
 
 SKILLS
-- Languages: Java (8–21 LTS), Python 3
-- Frontend: React
+- Languages: Java (8–21 LTS), Scala, Python 3
+- Frontend: React (Hooks, Components, SPA), JavaScript (ES6+), TypeScript, Tailwind CSS
 - Frameworks & APIs: Spring Boot, Spring Cloud, Spring Data JPA, Java Spring, GraphQL, RESTful APIs
-- Architecture & Cloud: Microservices, Event Driven Architecture, Apache Kafka, AWS, Kubernetes, Docker, Terraform
-- Security & Governance: OPA, Spectral, API Compliance
-- Observability: Splunk (Certified Admin & Power User), Dynatrace, Prometheus, Redis
-- AI & Development: AI Programmer (Claude Code, GitHub Copilot Pro, Gemini), JUnit, Mockito, Testcontainers
+- Cloud & Serverless: AWS, AWS Lambda, GCP (GKE), PCF (Pivotal Cloud Foundry), Kubernetes, Docker, Terraform
+- CI/CD & Deployments: Jenkins, Spinnaker, Blue-Green Deployment Strategy, Zero-Downtime Releases
+- Databases & Big Data: PostgreSQL, MongoDB, MySQL, Cassandra, Redis, Apache Spark, Apache NiFi, Kylo
+- Testing & Quality: Component Testing, Contract Testing, End-to-End (E2E), Acceptance Testing, JUnit 5, Mockito, Testcontainers
+- Security & Governance: OPA (Rego), Spectral-to-OPA Policy Migration, API Compliance, OAuth2/OIDC
+- Observability: Splunk (Certified Admin & Power User), Dynatrace, Prometheus
+- Leadership & AI: Mentoring Junior Engineers, Cross-Functional Alignment (Product, Principal Engineers, EMs), Claude Code custom skills
 
 EXPERIENCE
 ${experience.map(e => `
@@ -147,14 +150,17 @@ EDUCATION
             <h2 className="text-xs font-mono font-bold uppercase tracking-wider text-brand-400 border-b border-white/10 pb-1 mb-2">
               Core Technical Competencies
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-              <div><strong className="text-white">Languages:</strong> Java (8–21 LTS), Python 3</div>
-              <div><strong className="text-white">Frontend:</strong> React</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+              <div><strong className="text-white">Languages:</strong> Java (8–21 LTS), Scala, Python 3</div>
+              <div><strong className="text-white">Frontend:</strong> React (Hooks, Components, SPA), JavaScript (ES6+), TypeScript, Tailwind</div>
               <div><strong className="text-white">Frameworks & APIs:</strong> Spring Boot, Spring Cloud, Spring Data JPA, GraphQL, REST</div>
-              <div><strong className="text-white">Architecture & Cloud:</strong> Microservices, Event-Driven Architecture, Kafka, AWS, Kubernetes, Docker, Terraform</div>
-              <div><strong className="text-white">Security & Governance:</strong> OPA (Open Policy Agent), Spectral, API Compliance</div>
-              <div><strong className="text-white">Observability & Data:</strong> Splunk (Certified Admin & Power User), Dynatrace, Prometheus, Redis</div>
-              <div><strong className="text-white">AI Developer Tools:</strong> Claude Code custom skills, GitHub Copilot Pro, Gemini</div>
+              <div><strong className="text-white">Cloud & Serverless:</strong> AWS, AWS Lambda, GCP (GKE), PCF, Kubernetes, Docker, Terraform</div>
+              <div><strong className="text-white">CI/CD & Deployments:</strong> Jenkins, Spinnaker, Blue-Green Deployments, Zero-Downtime Rollouts</div>
+              <div><strong className="text-white">Databases & Big Data:</strong> PostgreSQL, MongoDB, MySQL, Cassandra, Redis, Apache Spark, NiFi</div>
+              <div><strong className="text-white">Testing & Quality:</strong> Component, Contract, E2E, Acceptance Testing, JUnit 5, Mockito, Testcontainers</div>
+              <div><strong className="text-white">Security & Governance:</strong> OPA (Rego), Spectral-to-OPA Migration, Enterprise API Compliance</div>
+              <div><strong className="text-white">Observability & Tools:</strong> Splunk (Certified Admin & Power User), Dynatrace, Prometheus</div>
+              <div><strong className="text-white">Leadership:</strong> Junior Mentorship, Cross-Functional Alignment (Product, Principal, EM)</div>
             </div>
           </div>
 
