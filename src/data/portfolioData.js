@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Velmurugan Selvan",
   title: "Senior Software Engineer",
-  tagline: "16+ Years Engineering Scalable Microservices, Cloud Infrastructure & Enterprise API Governance",
+  tagline: "High-Throughput Microservices & Event-Driven Systems (16+ Years Experience)",
   summary: "Senior Software Engineer with over 16 years of experience specializing in highly scalable backend systems, cloud infrastructure, and enterprise API governance. Proven track record designing and deploying distributed Microservices using Java 21, Spring Boot, and Event Driven Architecture. Expertise in platform observability, container orchestration, and integrating modern AI developer tools into enterprise engineering workflows to accelerate delivery.",
   location: "Wilmington, DE, USA",
   email: "svelmurugansuresh@gmail.com",
@@ -14,12 +14,12 @@ export const personalInfo = {
   status: "Actively seeking Senior / Staff / Lead Software Engineer & Engineering Management roles",
   geographicTracks: [
     {
-      region: "United States (National)",
-      details: "Remote-first preferred / Open nationwide (H-1B transfer sponsorship supported)"
+      region: "United States Opportunities",
+      details: "Open nationwide (remote-first preferred) for Senior, Staff, and Lead engineering roles with standard H-1B transfer sponsorship."
     },
     {
-      region: "Europe & UK",
-      details: "Open to relocation with visa sponsorship across Germany, Ireland, Netherlands, UK, Spain, Sweden, Denmark, Switzerland"
+      region: "International Relocation (Europe & UK)",
+      details: "Open to international relocation with work visa sponsorship across Germany, Ireland, Netherlands, UK, Switzerland, and Sweden."
     }
   ]
 };
@@ -120,30 +120,12 @@ export const caseStudies = [
       "Demonstrated reliable zero-downtime platform scaling across PCF enterprise clusters"
     ],
     tech: ["Java 11", "Spring Boot", "Microservices", "Pivotal Cloud Foundry (PCF)", "Agile/Scrum", "Team Leadership"]
-  },
-  {
-    id: "autofinder-pro-ai",
-    company: "Open Source / Independent Architecture",
-    role: "Creator & Systems Architect",
-    period: "2024 – 2026",
-    title: "AutoFinder Pro: Unified Multi-Portal Vehicle Aggregator",
-    category: "Full-Stack & AI Systems",
-    featured: false,
-    overview: "Built a full-stack used car search and algorithmic deal evaluation platform aggregating listings across Autotrader, Cars.com, CarGurus, and Craigslist.",
-    challenge: "Consolidating heterogeneous marketplace feeds and computing fair-market price deviations with instant faceted filtering without anti-bot latency delays.",
-    solution: "Developed an Express REST API backend with full-text fuzzy querying, combined with a high-performance React 18, Vite, and Tailwind CSS frontend. Integrated automated Playwright/Chrome DevTools test audits to guarantee 0 console errors and sub-second rendering.",
-    impact: [
-      "Aggregates 50+ rich real-world listings across 4 major US marketplaces",
-      "Real-time deal rating engine calculating exact dollar savings vs market indices",
-      "Passed automated headless Chrome DevTools audit with sub-900ms load time and clean a11y standards"
-    ],
-    tech: ["React 18", "Node.js / Express", "Tailwind CSS", "Vite", "Playwright", "Chrome DevTools", "REST APIs"]
   }
 ];
 
 export const skillCategories = [
   {
-    category: "Backend & Distributed Systems",
+    category: "Java & Distributed Backend",
     icon: "Server",
     skills: [
       { name: "Java (8, 11, 17, 21 LTS)", level: "Expert", years: "16+ yrs" },
@@ -169,36 +151,48 @@ export const skillCategories = [
     ]
   },
   {
+    category: "Databases & Data Systems",
+    icon: "Database",
+    skills: [
+      { name: "PostgreSQL", level: "Advanced", years: "8+ yrs" },
+      { name: "Apache Cassandra (NoSQL)", level: "Advanced", years: "6+ yrs" },
+      { name: "Redis Caching & In-Memory Store", level: "Advanced", years: "7+ yrs" },
+      { name: "Apache NiFi & Kylo (Data Pipelines)", level: "Advanced", years: "5+ yrs" },
+      { name: "Relational Schema Design & SQL", level: "Expert", years: "14+ yrs" }
+    ]
+  },
+  {
+    category: "Frontend Engineering (React)",
+    icon: "Code2",
+    skills: [
+      { name: "React (Modern Functional & Hooks)", level: "Proficient", years: "4+ yrs" },
+      { name: "JavaScript (ES6+) & TypeScript", level: "Proficient", years: "6+ yrs" },
+      { name: "HTML5 / CSS3 / Tailwind CSS", level: "Proficient", years: "5+ yrs" },
+      { name: "Vite & Modern Frontend Tooling", level: "Proficient", years: "3+ yrs" },
+      { name: "Single Page Applications (SPA)", level: "Proficient", years: "4+ yrs" }
+    ]
+  },
+  {
     category: "API Governance & Security",
     icon: "ShieldCheck",
     skills: [
       { name: "Open Policy Agent (OPA)", level: "Advanced", years: "4+ yrs" },
       { name: "Spectral API Linting & Rulesets", level: "Expert", years: "4+ yrs" },
       { name: "Enterprise API Compliance & Auditing", level: "Expert", years: "5+ yrs" },
-      { name: "OAuth 2.0, OIDC & JWT", level: "Advanced", years: "8+ yrs" },
-      { name: "API Security & RBAC", level: "Advanced", years: "10+ yrs" }
+      { name: "OAuth 2.0, OIDC & JWT Security", level: "Advanced", years: "8+ yrs" },
+      { name: "API Security Standards & RBAC", level: "Advanced", years: "10+ yrs" }
     ]
   },
   {
-    category: "Observability, Telemetry & Data",
+    category: "Observability & AI Tooling",
     icon: "Activity",
     skills: [
       { name: "Splunk (Certified Admin & Power User)", level: "Certified Expert", years: "8+ yrs" },
       { name: "Dynatrace APM", level: "Advanced", years: "5+ yrs" },
       { name: "Prometheus & Grafana", level: "Advanced", years: "5+ yrs" },
-      { name: "Redis Caching", level: "Advanced", years: "7+ yrs" },
-      { name: "PostgreSQL & Cassandra", level: "Advanced", years: "6+ yrs" }
-    ]
-  },
-  {
-    category: "AI Developer Tooling & Quality",
-    icon: "Cpu",
-    skills: [
-      { name: "Claude Code Custom Skills", level: "Expert", years: "Cutting-edge" },
+      { name: "Claude Code Custom Skills", level: "Advanced", years: "Cutting-edge" },
       { name: "GitHub Copilot Pro & AI Workflows", level: "Advanced", years: "3+ yrs" },
-      { name: "JUnit 5 & Mockito", level: "Expert", years: "14+ yrs" },
-      { name: "Testcontainers Integration Testing", level: "Advanced", years: "5+ yrs" },
-      { name: "React (Modern Frontend / UI)", level: "Proficient", years: "4+ yrs" }
+      { name: "JUnit 5, Mockito & Testcontainers", level: "Expert", years: "14+ yrs" }
     ]
   }
 ];

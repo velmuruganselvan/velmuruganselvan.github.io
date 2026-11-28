@@ -6,6 +6,8 @@ import {
   ShieldCheck, 
   Activity, 
   Cpu, 
+  Database,
+  Code2,
   Check, 
   Sparkles,
   Award
@@ -17,9 +19,10 @@ export default function SkillMatrix() {
   const icons = [
     <Server className="w-4 h-4" />,
     <Cloud className="w-4 h-4" />,
+    <Database className="w-4 h-4" />,
+    <Code2 className="w-4 h-4" />,
     <ShieldCheck className="w-4 h-4" />,
-    <Activity className="w-4 h-4" />,
-    <Cpu className="w-4 h-4" />
+    <Activity className="w-4 h-4" />
   ];
 
   return (

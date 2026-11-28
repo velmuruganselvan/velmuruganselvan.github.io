@@ -22,6 +22,8 @@ export default function Hero({ onOpenResume }) {
     "Apache Kafka",
     "AWS MSK",
     "Kubernetes & Docker",
+    "PostgreSQL & Cassandra",
+    "React",
     "OPA & Spectral",
     "Splunk Certified Admin",
     "Dynatrace & Prometheus",
@@ -62,9 +64,9 @@ export default function Hero({ onOpenResume }) {
 
           {/* Main Headline */}
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.15]">
-            Senior Software Engineer &{' '}
-            <span className="bg-gradient-to-r from-sky-400 via-brand-400 to-indigo-300 bg-clip-text text-transparent">
-              Distributed Systems Architect
+            Senior Software Engineer{' '}
+            <span className="block mt-1 sm:mt-2 text-2xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-sky-400 via-brand-400 to-indigo-300 bg-clip-text text-transparent">
+              — High-Throughput Microservices & Event-Driven Systems
             </span>
           </h1>
 

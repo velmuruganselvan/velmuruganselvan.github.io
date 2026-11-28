@@ -116,17 +116,17 @@ export default function ContactSection() {
               <div className="p-3 rounded-xl bg-white/5 border border-white/5 text-xs">
                 <div className="flex items-center gap-1.5 font-bold text-slate-200">
                   <Globe className="w-3.5 h-3.5 text-brand-400" />
-                  <span>USA Roles (Nationwide)</span>
+                  <span>United States Opportunities</span>
                 </div>
                 <p className="text-slate-400 text-[11px] mt-0.5 leading-relaxed">
-                  Remote-first preferred. Open nationwide with standard <strong className="text-slate-200">H-1B transfer sponsorship</strong>.
+                  Open nationwide (remote-first preferred) with standard <strong className="text-slate-200">H-1B transfer sponsorship</strong>.
                 </p>
               </div>
 
               <div className="p-3 rounded-xl bg-white/5 border border-white/5 text-xs">
                 <div className="flex items-center gap-1.5 font-bold text-slate-200">
                   <Globe className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Europe & UK Relocation</span>
+                  <span>International Relocation (Europe & UK)</span>
                 </div>
                 <p className="text-slate-400 text-[11px] mt-0.5 leading-relaxed">
                   Open to international relocation with <strong className="text-slate-200">visa sponsorship</strong> across Germany, Ireland, Netherlands, UK, Switzerland, and Sweden.

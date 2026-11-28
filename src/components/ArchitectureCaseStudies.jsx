@@ -15,7 +15,7 @@ import {
 export default function ArchitectureCaseStudies() {
   const [activeFilter, setActiveFilter] = useState('All');
 
-  const categories = ['All', 'Distributed Systems & Governance', 'High-Volume Retail APIs', 'Cloud Data Engineering', 'Full-Stack & AI Systems'];
+  const categories = ['All', 'Distributed Systems & Governance', 'High-Volume Retail APIs', 'Cloud Data Engineering', 'Technical Leadership & Automation'];
 
   const filteredStudies = activeFilter === 'All' 
     ? caseStudies 
