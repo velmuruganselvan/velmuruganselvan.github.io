@@ -1,8 +1,8 @@
 export const personalInfo = {
   name: "Velmurugan Selvan",
   title: "Senior Software Engineer",
-  tagline: "High-Throughput Microservices & Event-Driven Systems (16+ Years Experience)",
-  summary: "Senior Software Engineer with over 16 years of experience specializing in highly scalable backend systems, cloud infrastructure (AWS, GCP, PCF), and enterprise API governance. Proven track record designing and deploying distributed microservices using Java 21, Spring Boot, and Event-Driven Architecture (Kafka / AWS MSK). Spearheaded major enterprise policy migrations from Spectral to Open Policy Agent (OPA), built widely adopted developer skills at JPMorgan Chase, and delivered high-throughput streaming and transaction systems across Capital One, The Home Depot, and Ford Motors.",
+  tagline: "High-Throughput Microservices & Event-Driven Systems (15+ Years Experience)",
+  summary: "Senior Software Engineer with over 15 years of experience specializing in highly scalable backend systems, cloud infrastructure (AWS, GCP, PCF), and enterprise API governance. Proven track record designing and deploying distributed microservices using Java 21, Spring Boot, and Event-Driven Architecture (Kafka / AWS MSK). Spearheaded major enterprise policy migrations from Spectral to Open Policy Agent (OPA), built widely adopted developer skills at JPMorgan Chase, authored Architectural Decision Records (ADRs) and collaborated on PRDs, executed Blue-Green zero-downtime deployments, and delivered high-throughput streaming and transaction systems across Capital One, The Home Depot, and Ford Motors.",
   location: "Wilmington, DE, USA",
   email: "svelmurugansuresh@gmail.com",
   phone: "+1 (302) 679-4571",
@@ -27,7 +27,7 @@ export const personalInfo = {
 export const metrics = [
   {
     label: "Years of Engineering Experience",
-    value: "16+",
+    value: "15+",
     sub: "Enterprise Java & Cloud Architecture"
   },
   {
@@ -53,39 +53,41 @@ export const caseStudies = [
     company: "JPMorgan Chase & Co. (JPMC)",
     role: "Senior Software Engineer",
     period: "Oct 2022 – Present",
-    title: "Enterprise API Governance: Spectral-to-OPA Migration & Platform Skills",
+    title: "Enterprise API Governance: Spectral-to-OPA Migration, ADR/PRD & Platform Skills",
     category: "Distributed Systems & Governance",
     featured: true,
-    overview: "Spearheaded the major enterprise migration from Spectral linting to Open Policy Agent (OPA), converting all existing compliance policies into declarative OPA/Rego rules, while authoring custom CCB skills widely adopted across JPMC engineering squads.",
-    challenge: "Legacy Spectral linting rules suffered from fragmentation, lacked deep programmatic policy expressiveness, and slowed CI/CD verification times across hundreds of high-throughput financial microservices.",
-    solution: "Engineered automated policy enforcement pipelines by converting 100% of existing policies into unified OPA Rego policies. Architected low-latency microservices with Java 21 and Spring Boot inside Kubernetes, decoupled banking transactions using Apache Kafka and AWS MSK, authored widely used developer skills, mentored junior engineers, and partnered with Product Managers, Principal Engineers, and Engineering Managers on roadmap prioritization.",
+    overview: "Spearheaded the major enterprise migration from Spectral linting to Open Policy Agent (OPA), converting 100% of existing compliance policies into declarative OPA/Rego rules, while authoring Architectural Decision Records (ADRs), partnering on PRDs with Product and Principal Engineers, implementing Blue-Green zero-downtime deployments, and creating custom developer skills widely adopted across JPMC engineering squads.",
+    challenge: "Legacy Spectral linting rules suffered from fragmentation and performance bottlenecks, while scaling multi-squad microservices required rigorous architectural alignment (ADRs/PRDs), zero-downtime Blue-Green deployments, and robust contract/E2E testing suites.",
+    solution: "Engineered automated policy enforcement pipelines by converting 100% of existing policies into unified OPA Rego policies. Authored ADRs and collaborated on PRDs with Product Managers, Principal Engineers, and Engineering Managers to drive technical priorities. Architected low-latency microservices with Java 21 and Spring Boot inside Kubernetes, decoupled banking transactions using Apache Kafka and AWS MSK, executed automated Blue-Green zero-downtime deployments, established end-to-end, contract, and acceptance testing pipelines, authored widely used CCB developer skills, and mentored junior engineers.",
     impact: [
       "Successfully migrated 100% of legacy Spectral rules into standardized, high-performance OPA Rego policies",
+      "Authored Architectural Decision Records (ADRs) and collaborated on PRDs with Product and Principal Engineers to define enterprise roadmaps",
+      "Executed automated Blue-Green zero-downtime deployment strategies across Kubernetes clusters",
+      "Instituted comprehensive Contract, End-to-End (E2E), and Acceptance testing pipelines guaranteeing backwards compatibility",
       "Created custom CCB developer skills widely adopted and utilized across JPMorgan Chase teams",
       "Decoupled monolithic banking workflows into resilient, event-driven microservices on AWS MSK",
-      "Mentored junior engineers on clean microservices design, OPA policies, and automated CI/CD quality gates",
-      "Collaborated closely with Product, Principal Engineers, and EMs to align architecture with strategic business priorities"
+      "Mentored junior engineers on clean microservices design, OPA policies, and automated CI/CD quality gates"
     ],
-    tech: ["Java 21", "Spring Boot", "OPA (Open Policy Agent / Rego)", "Spectral-to-OPA Migration", "Apache Kafka", "AWS MSK", "Kubernetes", "Dynatrace", "Splunk", "Testcontainers"]
+    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral-to-OPA Migration", "Blue-Green Deployments", "ADR / PRD Governance", "Contract & E2E Testing", "Apache Kafka", "AWS MSK", "Kubernetes", "Dynatrace", "Splunk"]
   },
   {
     id: "home-depot-coupon-engine",
     company: "The Home Depot (via ATOS)",
     role: "Consultant / Backend Architect",
     period: "Aug 2021 – Oct 2022",
-    title: "High-Throughput Retail Coupon & Transactions Engine",
+    title: "High-Throughput Retail Coupon & Transactions Engine (Java 17)",
     category: "High-Volume Retail APIs",
     featured: true,
-    overview: "Architected high-availability backend API services and integration frameworks processing high-volume retail coupon and promotion transactions for millions of retail customers with zero-downtime Blue-Green deployments.",
+    overview: "Architected high-availability backend API services and integration frameworks using Java 17, Spring Boot, PostgreSQL, and Cassandra processing high-volume retail coupon and promotion transactions for millions of retail customers with zero-downtime Blue-Green deployments.",
     challenge: "Handling massive concurrent spikes during promotional campaigns and seasonal peaks without latency degradation or database contention.",
-    solution: "Built a distributed multi-tier architecture using Java 11, Spring Boot, PostgreSQL, and Apache Cassandra for ultra-fast key-value lookups. Implemented automated Blue-Green deployment strategies on Google Kubernetes Engine (GKE) via Jenkins and Spinnaker with rigorous contract and component testing.",
+    solution: "Built a distributed multi-tier architecture using Java 17, Spring Boot, PostgreSQL, and Apache Cassandra for ultra-fast key-value lookups. Implemented automated Blue-Green deployment strategies on Google Kubernetes Engine (GKE) via Jenkins and Spinnaker with rigorous contract, component, and acceptance testing.",
     impact: [
-      "Processed high-volume peak transactions with sub-50ms p99 latency",
+      "Processed high-volume peak transactions with sub-50ms p99 latency on Java 17 and Spring Boot",
       "Achieved zero-downtime Blue-Green deployments via automated GKE, Jenkins, and Spinnaker pipelines",
-      "Ensured rock-solid backward compatibility through automated component and contract testing suites",
+      "Ensured rock-solid backward compatibility through automated component, contract, and acceptance testing suites",
       "Eliminated transaction bottlenecks using Cassandra distributed caching and resilient connection pooling"
     ],
-    tech: ["Java 11", "Spring Boot", "Apache Cassandra", "PostgreSQL", "Docker", "GKE", "Jenkins", "Spinnaker", "Blue-Green Deployments", "Contract Testing"]
+    tech: ["Java 17", "Spring Boot", "Apache Cassandra", "PostgreSQL", "Docker", "GKE", "Jenkins", "Spinnaker", "Blue-Green Deployments", "Contract & Component Testing"]
   },
   {
     id: "capital-one-data-ingest",
@@ -132,7 +134,7 @@ export const skillCategories = [
     category: "Java & Distributed Backend",
     icon: "Server",
     skills: [
-      { name: "Java (8, 11, 17, 21 LTS)", level: "Expert", years: "16+ yrs" },
+      { name: "Java (8, 11, 17, 21 LTS)", level: "Expert", years: "15+ yrs" },
       { name: "Spring Boot & Spring Cloud", level: "Expert", years: "12+ yrs" },
       { name: "Microservices Architecture", level: "Expert", years: "12+ yrs" },
       { name: "Event-Driven Architecture (EDA)", level: "Advanced", years: "8+ yrs" },
@@ -201,11 +203,13 @@ export const skillCategories = [
     ]
   },
   {
-    category: "API Governance & Security",
+    category: "API Governance & Architecture",
     icon: "ShieldCheck",
     skills: [
       { name: "Open Policy Agent (OPA / Rego)", level: "Expert", years: "4+ yrs" },
       { name: "Spectral-to-OPA Policy Migration", level: "Expert", years: "4+ yrs" },
+      { name: "ADR (Architectural Decision Records)", level: "Expert", years: "8+ yrs" },
+      { name: "PRD & Engineering Roadmaps", level: "Expert", years: "8+ yrs" },
       { name: "Enterprise API Compliance & Standards", level: "Expert", years: "6+ yrs" },
       { name: "OAuth 2.0, OIDC & JWT", level: "Advanced", years: "8+ yrs" },
       { name: "API Security & RBAC Policies", level: "Advanced", years: "10+ yrs" }
@@ -217,7 +221,8 @@ export const skillCategories = [
     skills: [
       { name: "Splunk (Certified Admin & Power User)", level: "Certified Expert", years: "8+ yrs" },
       { name: "Dynatrace APM & Prometheus", level: "Advanced", years: "6+ yrs" },
-      { name: "Claude Code Custom Skills", level: "Advanced", years: "Cutting-edge" },
+      { name: "Custom Developer Skills (JPMC)", level: "Expert", years: "4+ yrs" },
+      { name: "Enterprise Chatbots (Ford Motors)", level: "Advanced", years: "5+ yrs" },
       { name: "Mentoring Junior Engineers", level: "Expert", years: "8+ yrs" },
       { name: "Cross-Functional Alignment (Product/Principal/EM)", level: "Expert", years: "8+ yrs" }
     ]
@@ -235,12 +240,14 @@ export const experience = [
       "Accomplished enterprise-wide migration from Spectral to Open Policy Agent (OPA), converting 100% of legacy API compliance rules into unified declarative OPA/Rego policies.",
       "Spearheaded design and production launch of custom CCB developer skills that became widely adopted across JPMorgan Chase engineering squads.",
       "Architected robust backend solutions using Java Spring and Spring Boot within a Kubernetes environment, scaling infrastructure for high-throughput, low-latency financial transactions.",
+      "Authored Architectural Decision Records (ADRs) and collaborated on Product Requirement Documents (PRDs) alongside Product Managers and Principal Engineers to steer strategic system designs.",
+      "Implemented automated Blue-Green deployment strategies and established multi-tier Contract, End-to-End (E2E), and Acceptance testing suites to ensure continuous, zero-downtime releases.",
       "Drove Event-Driven Architecture initiatives utilizing Apache Kafka and AWS MSK to decouple monolithic processes into scalable microservices.",
       "Mentored junior engineers on microservices architecture, OPA policy authoring, contract testing, and CI/CD best practices.",
       "Collaborated closely with Product Managers, Principal Engineers, and Engineering Managers to prioritize technical roadmaps and architectural standards.",
       "Established comprehensive system monitoring and alerting by integrating Dynatrace, Prometheus, and Splunk, enabling proactive issue resolution."
     ],
-    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral Migration", "Kafka", "AWS MSK", "Kubernetes", "Splunk", "Dynatrace", "Mentorship"]
+    tech: ["Java 21", "Spring Boot", "OPA (Rego)", "Spectral Migration", "Blue-Green Deployments", "ADR / PRD", "Contract & E2E Testing", "Kafka", "AWS MSK", "Kubernetes", "Splunk", "Dynatrace", "Mentorship"]
   },
   {
     role: "Consultant / Backend Architect",
@@ -249,11 +256,11 @@ export const experience = [
     period: "Aug 2021 – Oct 2022",
     type: "Contract",
     highlights: [
-      "Architected high-availability backend API services using Java 11, Spring Boot, PostgreSQL, and Cassandra to process high-volume retail coupon transactions.",
+      "Architected high-availability backend API services using Java 17, Spring Boot, PostgreSQL, and Cassandra to process high-volume retail coupon transactions.",
       "Spearheaded cloud deployment pipelines on Google Kubernetes Engine (GKE) utilizing Jenkins and Spinnaker with automated Blue-Green deployment strategies achieving zero downtime.",
       "Implemented rigorous contract testing, component testing, and acceptance testing suites to guarantee backward compatibility and continuous delivery."
     ],
-    tech: ["Java 11", "Spring Boot", "Cassandra", "PostgreSQL", "Docker", "GKE", "Spinnaker", "Jenkins", "Blue-Green Deployments", "Contract Testing"]
+    tech: ["Java 17", "Spring Boot", "Cassandra", "PostgreSQL", "Docker", "GKE", "Spinnaker", "Jenkins", "Blue-Green Deployments", "Contract & Component Testing"]
   },
   {
     role: "Senior Consultant",

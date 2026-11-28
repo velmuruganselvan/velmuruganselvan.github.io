@@ -16,7 +16,7 @@ export default function ExperienceTimeline() {
           Career Experience & Enterprise Impact
         </h2>
         <p className="text-sm sm:text-base text-slate-400 mt-3 leading-relaxed">
-          16+ years of sustained delivery scaling distributed systems and leading engineering initiatives across banking, retail, and automotive domains.
+          15+ years of sustained delivery scaling distributed systems and leading engineering initiatives across banking, retail, and automotive domains.
         </p>
       </div>
 

@@ -72,7 +72,7 @@ export default function Hero({ onOpenResume }) {
 
           {/* Subtitle / Positioning Statement */}
           <p className="text-base sm:text-xl text-slate-300 leading-relaxed max-w-3xl mx-auto font-normal">
-            16+ years architecting mission-critical, high-throughput microservices, event-driven streaming architectures (<strong className="text-white font-semibold">Kafka / AWS MSK</strong>), and automated enterprise API governance (<strong className="text-white font-semibold">OPA / Spectral</strong>) across <strong className="text-white font-semibold">JPMorgan Chase</strong>, <strong className="text-white font-semibold">Capital One</strong>, <strong className="text-white font-semibold">The Home Depot</strong>, and <strong className="text-white font-semibold">Ford Motors</strong>.
+            15+ years architecting mission-critical, high-throughput microservices, event-driven streaming architectures (<strong className="text-white font-semibold">Kafka / AWS MSK</strong>), and automated enterprise API governance (<strong className="text-white font-semibold">OPA / Spectral</strong>) across <strong className="text-white font-semibold">JPMorgan Chase</strong>, <strong className="text-white font-semibold">Capital One</strong>, <strong className="text-white font-semibold">The Home Depot</strong>, and <strong className="text-white font-semibold">Ford Motors</strong>.
           </p>
 
           {/* Action CTAs */}

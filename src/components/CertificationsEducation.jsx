@@ -96,7 +96,7 @@ export default function CertificationsEducation() {
               <strong className="text-brand-300 block font-bold text-sm mb-1">
                 The Architect Advantage:
               </strong>
-              Combining deep academic foundations with 16+ years of continuous hands-on enterprise delivery, modern Java 21 LTS architecture, and cutting-edge AI-assisted developer enablement.
+              Combining deep academic foundations with 15+ years of continuous hands-on enterprise delivery, modern Java 21 LTS architecture, and cutting-edge AI-assisted developer enablement.
             </div>
 
           </div>

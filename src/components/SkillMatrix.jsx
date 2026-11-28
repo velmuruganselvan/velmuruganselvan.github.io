@@ -34,7 +34,7 @@ export default function SkillMatrix() {
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-mono font-semibold uppercase tracking-wider mb-3">
             <Cpu className="w-3.5 h-3.5" />
-            <span>16+ Years Hands-On Depth</span>
+            <span>15+ Years Hands-On Depth</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
             Comprehensive Technical Skill Matrix
